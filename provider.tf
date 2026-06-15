@@ -9,7 +9,7 @@ terraform{
         resource_group_name="serviceconnection"
         storage_account_name="storageyaml1993"
         container_name="storageyamlcontainer"
-        key="delta"
+        key="terraform.tfstate"
     }
 }
 
